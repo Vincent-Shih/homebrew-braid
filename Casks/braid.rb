@@ -1,8 +1,8 @@
 # Homebrew cask for Braid: https://github.com/Vincent-Shih/braid
 # Template: scripts/update-tap.sh fills in the version and checksum and pushes it to the tap.
 cask "braid" do
-  version "0.1.0"
-  sha256 "ab7091eb6b1234e3131b7e0913df89b97aafc742621959111033bddb4fc739fa"
+  version "0.1.1"
+  sha256 "85c740e846bc7e64e85ba8b0c94bd2b7f2503267609c3a35416a50e5ac50184a"
 
   url "https://github.com/Vincent-Shih/braid/releases/download/v#{version}/Braid-#{version}-macos-universal.zip"
   name "Braid"
